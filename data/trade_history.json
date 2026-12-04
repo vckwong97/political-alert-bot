@@ -62033,6 +62033,20 @@
       "trade_date": "2026-11-16",
       "disclosure_date": "2026-11-21",
       "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf"
+    },
+    {
+      "id": "trade:6fe68af7f9e745ac8b95b5c8",
+      "person": "Debbie Dingell",
+      "office": "House",
+      "party": "",
+      "state": "",
+      "action": "Sell",
+      "ticker": "KO",
+      "company": "Coca-Cola Company",
+      "amount": "$15,001 - $50,000",
+      "trade_date": "2026-11-23",
+      "disclosure_date": "2026-11-30",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf"
     }
   ]
 }
