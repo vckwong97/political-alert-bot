@@ -62047,6 +62047,34 @@
       "trade_date": "2026-11-23",
       "disclosure_date": "2026-11-30",
       "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf"
+    },
+    {
+      "id": "trade:b5fba89372154b119e071afa",
+      "person": "Mike Kelly",
+      "office": "House",
+      "party": "",
+      "state": "",
+      "action": "Sell",
+      "ticker": "MCD",
+      "company": "McDonald's Corporation Common Stock",
+      "amount": "$1,001 - $15,000",
+      "trade_date": "2026-11-12",
+      "disclosure_date": "2026-12-04",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf"
+    },
+    {
+      "id": "trade:fb65cc3d2a43dc2b3ad4634f",
+      "person": "Lloyd Doggett",
+      "office": "House",
+      "party": "",
+      "state": "",
+      "action": "Buy",
+      "ticker": "PG",
+      "company": "Procter & Gamble Company",
+      "amount": "$1,001 - $15,000",
+      "trade_date": "2026-11-16",
+      "disclosure_date": "2026-12-04",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf"
     }
   ]
 }
