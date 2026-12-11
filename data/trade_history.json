@@ -62075,6 +62075,48 @@
       "trade_date": "2026-11-16",
       "disclosure_date": "2026-12-04",
       "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf"
+    },
+    {
+      "id": "trade:3cb8f1ee9996f401dfa010d7",
+      "person": "David J. Taylor",
+      "office": "House",
+      "party": "",
+      "state": "",
+      "action": "Buy",
+      "ticker": "JPM",
+      "company": "JP Morgan Chase & Co. Common Stock",
+      "amount": "$1,001 - $15,000",
+      "trade_date": "2026-12-09",
+      "disclosure_date": "2026-12-10",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf"
+    },
+    {
+      "id": "trade:ae6ceb61111a65ee2b2d76f6",
+      "person": "David J. Taylor",
+      "office": "House",
+      "party": "",
+      "state": "",
+      "action": "Sell",
+      "ticker": "T",
+      "company": "AT&T Inc.",
+      "amount": "$1,001 - $15,000",
+      "trade_date": "2026-12-09",
+      "disclosure_date": "2026-12-10",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf"
+    },
+    {
+      "id": "trade:fc87c020f7398bec638083bc",
+      "person": "David J. Taylor",
+      "office": "House",
+      "party": "",
+      "state": "",
+      "action": "Buy",
+      "ticker": "K",
+      "company": "JP Morgan Chase & Co. Common Stock (JPM) F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: David Taylor Trust > Sardinia Ready Mix 401 - Dave",
+      "amount": "$1,001 - $15,000",
+      "trade_date": "2026-12-09",
+      "disclosure_date": "2026-12-10",
+      "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf"
     }
   ]
 }
